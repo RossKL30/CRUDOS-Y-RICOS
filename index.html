@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crudos y Ricos - Datos de Pago y Catálogo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <img src="logo.jpeg" alt="Logo Crudos y Ricos" class="logo-img">
+    <h1>CRUDOS Y RICOS</h1>
+    <p>Del Kilómetro</p>
+  </header>
+
+  <!-- CALCULADORA DE TASA -->
+  <section class="card tasa-card">
+    <div class="tasa-header">
+      <h3>💶 Tasa BCV (Euro)</h3>
+      <div id="tasa-texto">1 € = 1012.07 Bs</div>
+    </div>
+
+    <div class="calc-box">
+      <div class="calc-input-group">
+        <label for="montoEuro">Monto (€):</label>
+        <input type="number" id="montoEuro" placeholder="Ej. 10" step="0.5">
+      </div>
+      <div class="calc-result">
+        <span>Total a pagar:</span>
+        <strong id="resultadoBs">0.00 Bs</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DATOS DE PAGO -->
+  <section class="card">
+    <h2>💳 Datos de Pago</h2>
+
+    <div class="pay-detail">
+      <div>
+        <strong>PAGO MÓVIL</strong><br>
+        <span>V-30103001 | BNC | 04142766257</span>
+      </div>
+      <button type="button" class="btn-copy" data-copy="04142766257">Copiar</button>
+    </div>
+
+    <div class="pay-detail">
+      <div>
+        <strong>BINANCE</strong><br>
+        <span>1129666061</span>
+      </div>
+      <button type="button" class="btn-copy" data-copy="1129666061">Copiar</button>
+    </div>
+
+    <a id="wsLink" href="https://wa.me/584142766257?text=Hola,%20adjunto%20comprobante%20de%20pago" class="btn-ws" target="_blank" rel="noopener noreferrer">
+      📲 Reportar Pago por WhatsApp
+    </a>
+  </section>
+
+  <!-- SECCIÓN CATÁLOGO DE PRODUCTOS -->
+  <section class="card">
+    <h2>🥟 Nuestro Catálogo tambien incluye</h2>
+
+    <div class="product-item">
+      <div class="product-info">
+        <h3>Pasapalos para Eventos</h3>
+        <p>Trufas, Minipizzas, Minipasteles, y más</p>
+      </div>
+      <div class="product-price">
+        <a href="https://wa.me/584142766257?text=Hola,%20deseo%20cotizar%20el%20costo%20para%20un%20evento" target="_blank" rel="noopener noreferrer" class="price-link">
+          Cotiza el costo 📞
+        </a>
+      </div>
+    </div>
+
+    <div class="product-item">
+      <div class="product-info">
+        <h3>Tequeños Tradicionales</h3>
+        <p>Queso, Tocineta Queso, Jamon Queso, Salchicha Queso</p>
+      </div>
+      <div class="product-price">20 ud</div>
+    </div>
+
+    <div class="product-item">
+      <div class="product-info">
+        <h3>Tequeños Dulces</h3>
+        <p>Guayaba y Queso, Arequipe, Chocolate</p>
+      </div>
+      <div class="product-price">25 ud</div>
+    </div>
+
+    <div class="product-item">
+      <div class="product-info">
+        <h3>Tequeños Jumbo (20 cm)</h3>
+        <p>Tradicionales, Dulces, Especiales</p>
+      </div>
+      <div class="product-price">10 ud</div>
+    </div>
+
+    <div class="product-item">
+      <div class="product-info">
+        <h3>Tequeños Merenderos (10 cm)</h3>
+        <p>Queso, Jamon Queso</p>
+      </div>
+      <div class="product-price">20 ud</div>
+    </div>
+
+    <div class="product-item">
+      <div class="product-info">
+        <h3>Pasteles Rellenos</h3>
+        <p>Carne, Pollo, Gordon, Tocineta, Pizza, Andino, Chuleta, y más</p>
+      </div>
+      <div class="product-price">10 ud</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>¡Gracias por preferir Crudos y Ricos!</p>
+    <p>Síguenos en Instagram como <strong>@crudosyricos</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+https://www.instagram.com/crudosyricos/
